@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photo Viewer</title>
+</head>
+<body>
+    <h1>My Photos</h1>
+    <ul>
+    {% for photo in photos %}
+        <li>
+            <h2>{{ photo[1] }}</h2>
+            <img src="/static/images/{{ photo[2] }}" alt="{{ photo[1] }}" width="200">
+        </li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
