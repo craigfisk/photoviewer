@@ -1,3 +1,3 @@
-*** README
+# README
 
 Flask app for family photos. 
